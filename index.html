@@ -529,6 +529,7 @@ footer .mark{color:var(--linen);display:inline-block;margin-bottom:12px}
 <form id="f" novalidate>
 <label class="vh" for="email">Email address</label>
 <input id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="name@example.com">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
 <button class="sub" type="submit">Tell me at launch</button>
 </form>
 <p id="msg" role="status" aria-live="polite"></p>
@@ -603,7 +604,11 @@ document.getElementById('cm').innerHTML=C.map(c=>`<tr><td class="k">${c[0]}</td>
 const f=document.getElementById('f'),em=document.getElementById('email'),m=document.getElementById('msg');
 f.addEventListener('submit',ev=>{ev.preventDefault();const v=em.value.trim();
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent='Enter an email address like name@example.com.';em.focus();return}
-m.textContent='Thank you. We will write to you on launch day.';f.reset()});
+const sb=f.querySelector('.sub');sb.disabled=true;sb.textContent='Sending…';m.textContent='';
+fetch('https://formsubmit.co/ajax/admin@wusaa.in',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,_subject:'New launch signup on wusaa.in',_template:'table',_captcha:'false',_honey:f._honey.value})})
+.then(r=>r.json()).then(d=>{if(d.success===false||d.success==='false')throw 0;m.textContent='Thank you. We will write to you on launch day.';f.reset()})
+.catch(()=>{m.innerHTML='That didn\u2019t go through. Please try again, or email <a href="mailto:admin@wusaa.in" style="color:inherit">admin@wusaa.in</a>.'})
+.finally(()=>{sb.disabled=false;sb.textContent='Tell me at launch'})});
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy',1800)}));
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
