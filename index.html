@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wusaa: queue, booking and billing for barbershops</title>
+<meta name="claude:search" content="Landing page for Wusaa, the app barbershops and their customers share. Customers join the queue or book a slot from anywhere and keep their haircut in a Hair Vault; barbershops run billing, commissions, offers and the queue in Wusaa Partner. Dark bottle green and crimson design with a split-flap queue board, barbershop photographs, an office-goer story told against a clock, a chair-occupancy heatmap you can fill with an offer, and a contact section.">
+<meta name="description" content="Wusaa is the app barbershops and their customers share. Join the queue from anywhere, keep your style in your Hair Vault, and run the shop's billing, commissions and offers from one app. Coming soon on Google Play.">
+<meta name="theme-color" content="#0d2a20">
+<link rel="canonical" href="https://wusaa.in/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Wusaa">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://wusaa.in/">
+<meta property="og:title" content="Wusaa: the chair is ready, the books are done">
+<meta property="og:description" content="Queue, booking and Hair Vault for customers. Billing, commissions and offers for barbershops. Coming soon on Google Play.">
+<meta property="og:image" content="https://wusaa.in/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wusaa: The chair is ready. The books are done.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wusaa: the chair is ready, the books are done">
+<meta name="twitter:description" content="Queue, booking and Hair Vault for customers. Billing, commissions and offers for barbershops.">
+<meta name="twitter:image" content="https://wusaa.in/og-image.jpg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="img/cut2.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://wusaa.in/#org", "name": "Wusaa", "url": "https://wusaa.in/", "logo": "https://wusaa.in/apple-touch-icon.png", "email": "admin@wusaa.in", "telephone": "+91-94776-42624", "areaServed": "IN", "contactPoint": {"@type": "ContactPoint", "telephone": "+91-94776-42624", "email": "admin@wusaa.in", "contactType": "customer support", "areaServed": "IN", "availableLanguage": ["en", "hi", "bn"]}}, {"@type": "WebSite", "@id": "https://wusaa.in/#site", "url": "https://wusaa.in/", "name": "Wusaa", "publisher": {"@id": "https://wusaa.in/#org"}, "inLanguage": "en-IN"}, {"@type": "SoftwareApplication", "name": "Wusaa Partner", "applicationCategory": "BusinessApplication", "operatingSystem": "Android", "description": "Queue, booking, billing, commissions and offers for barbershops.", "publisher": {"@id": "https://wusaa.in/#org"}}, {"@type": "SoftwareApplication", "name": "Wusaa", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android", "description": "Join your barbershop's queue from anywhere, book a slot and keep your haircut in a Hair Vault.", "publisher": {"@id": "https://wusaa.in/#org"}}]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2a20'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-style='italic' font-size='22' text-anchor='middle' fill='%23ece3d2'%3Ew%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  premium and confident, a company barbers trust and investors take seriously; plain words, local warmth
+   IDEA   the barbershop's evening: a departure board for the queue, a clock for the office-goer, a week of chairs filling up
+   PICTURE a split-flap queue board in the hero; later a sticky clock that runs the story, and a heatmap of empty chairs you can fill
+   COLOUR night bottle green ground, raw linen paper sections, crimson for what matters now; fixed palette, it is the brand
+   TYPE   Bodoni Moda for display and the big numerals (sign-painter contrast), Hanken Grotesk for text
+   LAYOUT laptop: title over a full-width board; story as sticky clock left, beats right; phone: stacked, board trimmed to three columns */
+:root{color-scheme:dark;--night:#0d2a20;--deep:#081d16;--green:#164a38;--line:#2b5b49;--linen:#ece3d2;--paper:#f4eee2;--crim:#b4182f;--rose:#ff8a9a;--ink:#17201c;--mute:#5a6159;--soft:#b9c7bf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:#b4182f33}
+body{margin:0;background:var(--night);color:var(--linen);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a,button,input{touch-action:manipulation}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+h1,h2,h3,.d{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,6.4vw,92px);font-weight:500}
+h2{font-size:clamp(38px,5.2vw,72px)}
+h3{font-size:clamp(24px,2.2vw,30px);line-height:1.12}
+p{margin:0;text-wrap:pretty}
+.in{max-width:1200px;margin:0 auto;padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
+.sec{padding-top:clamp(80px,11vw,150px);padding-bottom:clamp(80px,11vw,150px)}
+.lede{font-size:19px;color:var(--soft);max-width:34em}
+.paper{background:var(--paper);color:var(--ink)}
+.paper .lede{color:var(--mute)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--crim);color:#fff;padding:10px 14px;z-index:9}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+.paper :focus-visible{outline-color:var(--crim)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;font:600 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.btn.red{background:var(--crim);color:#fff}
+.btn.red:hover{background:#cf2240}
+.btn.line{border-color:#5f8576;color:var(--linen);background:transparent}
+.btn.line:hover{border-color:var(--linen)}
+.btn svg{width:18px;height:18px;flex:none}
+/* nav */
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap}
+.mark{font:italic 500 36px/1 "Bodoni Moda",Georgia,serif;text-decoration:none;letter-spacing:-.02em}
+.mark span{color:var(--crim);font-style:normal}
+.top nav{display:flex;gap:28px;font-size:15px;flex-wrap:wrap;align-items:center}
+.top nav a{text-decoration:none;color:var(--soft)}
+.top nav a:hover{color:#fff}
+.top nav .btn{min-height:42px;padding:8px 16px;color:#fff}
+/* hero */
+.hero{padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(56px,7vw,96px)}
+.hg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.75fr);gap:clamp(24px,5vw,72px);align-items:stretch}
+.ht{display:flex;flex-direction:column;justify-content:center}
+.ht .lede{margin-top:26px}
+.hp{margin:0;position:relative;min-height:420px}
+.hp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(.85) contrast(1.05)}
+.hp::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff14;background:linear-gradient(180deg,transparent 60%,#0d2a2066)}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;object-fit:cover}
+.shot figcaption{font-size:13px;margin-top:8px;color:var(--mute)}
+.wide img{aspect-ratio:21/8;object-position:50% 55%}
+.beat .shot{margin-top:22px;max-width:480px}
+.beat .shot img{aspect-ratio:3/2;border-radius:4px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.soonline{margin-top:16px;font-size:14px;color:var(--soft);display:flex;gap:8px;align-items:center}
+.soonline svg{width:14px;height:14px}
+/* board */
+.board{margin-top:clamp(40px,6vw,72px);background:#05130e;border:1px solid #1f4436;padding:clamp(14px,2.4vw,28px);box-shadow:0 40px 80px -40px #000c}
+.bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.bh b{font:500 clamp(22px,2.4vw,30px)/1.1 "Bodoni Moda",Georgia,serif}
+.bh span{font-size:14px;color:var(--soft)}
+.bh .live{display:inline-flex;align-items:center;gap:8px;color:var(--rose);font-weight:600}
+.bh .live i{width:8px;height:8px;border-radius:50%;background:var(--rose);animation:blink 1.6s ease-in-out 6}
+@keyframes blink{50%{opacity:.2}}
+.bscroll{overflow-x:auto}
+.brow{display:grid;grid-template-columns:repeat(4,max-content);gap:1.1em;align-items:center;padding:.4em 0;border-top:1px solid #163a2d;font-size:clamp(10px,1.4vw,17px)}
+.brow.hd{border-top:0;color:#8fa79c;padding-bottom:8px}
+.brow.hd small{font-size:13px}
+.brow.hd span:nth-child(1){width:calc(4*1.12em + 6px)}.brow.hd span:nth-child(2){width:calc(10*1.12em + 18px)}.brow.hd span:nth-child(3){width:calc(15*1.12em + 28px)}.brow.hd span:nth-child(4){width:calc(13*1.12em + 24px)}
+.flap{display:flex;gap:2px;font:700 1em/1 "Hanken Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.flap i{font-style:normal;flex:none;width:1.12em;height:1.7em;display:grid;place-items:center;background:linear-gradient(#173229 0 49%,#0a1c16 49% 51%,#142c23 51%);color:var(--linen);border-radius:2px;text-transform:uppercase}
+.flap i.f{animation:flip .18s ease-in}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(88deg)}100%{transform:rotateX(0)}}
+.flap.st i{color:#ffd6dc}
+.brow.you .flap i{background:linear-gradient(#5b1220 0 49%,#2c0810 49% 51%,#4e0f1b 51%);color:#fff}
+.bnote{margin-top:14px;font-size:13px;color:#8fa79c}
+/* hooks band */
+.hooks{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.hooks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hooks li{font:italic 500 clamp(20px,2vw,26px)/1.2 "Bodoni Moda",Georgia,serif}
+.hooks small{display:block;font:500 14px "Hanken Grotesk",sans-serif;font-style:normal;color:var(--soft);margin-top:6px}
+/* story */
+.story .head{max-width:780px;margin-bottom:clamp(40px,6vw,80px)}
+.sg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px)}
+.clock{position:sticky;top:12vh;align-self:start;padding-top:8px}
+.clock .t{font:500 clamp(84px,12vw,176px)/.9 "Bodoni Moda",Georgia,serif;letter-spacing:-.04em;font-variant-numeric:lining-nums;transition:opacity .25s}
+.clock .t sup{font-size:.28em;letter-spacing:0;margin-left:.08em;vertical-align:.95em;color:var(--crim)}
+.clock .day{margin-top:14px;font-size:16px;color:var(--mute)}
+.track{margin-top:28px;height:3px;background:#d9cfbc;position:relative}
+.track i{position:absolute;left:0;top:0;bottom:0;background:var(--crim);width:0;transition:width .5s cubic-bezier(.3,.7,.3,1)}
+.beats{list-style:none;margin:0;padding:0}
+.beat{padding:clamp(28px,4vw,44px) 0;border-top:1px solid #d6cbb6;min-height:400px;opacity:.5;transition:opacity .4s}
+.beat.on{opacity:1}
+.beat .bt{display:none;font:500 44px/1 "Bodoni Moda",Georgia,serif;color:var(--crim);margin-bottom:10px}
+.beat h3{margin-bottom:12px}
+.beat p{color:var(--mute);max-width:32em}
+.beat p+p{margin-top:12px}
+.scr{margin-top:22px;max-width:360px;background:#fff;border:1px solid #d6cbb6;border-radius:18px;padding:14px;box-shadow:0 18px 36px -22px #0d2a2066;color:var(--ink);font-size:14px}
+.scr .sh{display:flex;justify-content:space-between;font-weight:600;margin-bottom:10px}
+.scr .sh span{color:var(--mute);font-weight:500}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.slots span{border:1px solid #d6cbb6;border-radius:9px;padding:7px 0;text-align:center;color:#9aa29a;text-decoration:line-through;font-variant-numeric:tabular-nums;white-space:nowrap}
+.slots span.ok{color:var(--ink);text-decoration:none}
+.slots span.pick{background:var(--night);border-color:var(--night);color:#fff;text-decoration:none;font-weight:600}
+.scr .cta{margin-top:10px;background:var(--crim);color:#fff;border-radius:10px;padding:10px;text-align:center;font-weight:600}
+.wa{background:#e7f3e9;border-radius:14px 14px 14px 4px;padding:10px 12px;line-height:1.45}
+.wa b{display:block}
+.vault{display:flex;gap:10px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid #e3dccd}
+.vault svg{width:46px;height:46px;flex:none}
+.twist{background:var(--night);color:var(--linen);margin-top:clamp(40px,6vw,72px);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.twist h3{font-size:clamp(30px,3.4vw,46px)}
+.twist p{color:var(--soft)}
+.twist p+p{margin-top:14px}
+.twist .big{font:italic 500 clamp(24px,2.4vw,32px)/1.2 "Bodoni Moda",Georgia,serif;color:#fff}
+/* missing */
+.miss{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,64px)}
+.miss h3{padding-bottom:14px;border-bottom:2px solid var(--linen);margin-bottom:6px}
+.miss h3 small{display:block;font:500 15px "Hanken Grotesk",sans-serif;color:var(--soft);margin-top:6px;letter-spacing:0}
+.pair{list-style:none;margin:0;padding:0}
+.pair li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.pair s{color:#8fa79c;text-decoration:none;justify-self:start;background:linear-gradient(var(--rose),var(--rose)) 0 58%/0% 1.5px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .8s cubic-bezier(.6,0,.2,1)}
+.pair.go s{background-size:100% 1.5px}
+.pair li:nth-child(2) s{transition-delay:.15s}.pair li:nth-child(3) s{transition-delay:.3s}.pair li:nth-child(4) s{transition-delay:.45s}.pair li:nth-child(5) s{transition-delay:.6s}
+.pair b{font-weight:600;font-size:18px}
+/* partner */
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:start}
+.pts{list-style:none;margin:28px 0 0;padding:0}
+.pts li{padding:16px 0;border-top:1px solid #d6cbb6}
+.pts b{display:block;font-weight:600;font-size:18px}
+.pts span{color:var(--mute)}
+.heat{background:#fff;border:1px solid #d6cbb6;padding:clamp(16px,2.4vw,26px);box-shadow:0 30px 60px -36px #0d2a2077}
+.heat .hh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.heat .hh b{font:500 24px/1.1 "Bodoni Moda",Georgia,serif}
+.heat .hh span{font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:34px repeat(12,minmax(0,1fr));gap:3px;font-size:12px;color:var(--mute)}
+.grid .c{aspect-ratio:1/1;border-radius:3px;background:color-mix(in srgb,var(--night) calc(var(--v)*100%),#efe8da);transition:background-color .6s}
+.grid .c.e{outline:1.5px dashed var(--crim);outline-offset:-2px}
+.grid .c.fill{background:color-mix(in srgb,var(--crim) 70%,#efe8da)}
+.grid .r{display:flex;align-items:center;font-weight:600}
+.grid .hr{text-align:center;font-variant-numeric:tabular-nums}
+.leg{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.leg p{font-size:14px;color:var(--mute);max-width:28em}
+.leg button{font:600 15px "Hanken Grotesk",sans-serif;background:var(--crim);color:#fff;border:0;min-height:46px;padding:10px 18px;cursor:pointer}
+.leg button:hover{background:#cf2240}
+.leg button[disabled]{background:var(--night);cursor:default}
+#hmsg{min-height:1.5em;margin-top:10px;font-size:14px;color:var(--crim);font-weight:600}
+.comm{margin-top:18px;background:#fff;border:1px solid #d6cbb6;padding:18px 22px}
+.comm .hh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.comm .hh b{font:500 22px/1.1 "Bodoni Moda",Georgia,serif}
+.comm .hh span{font-size:13px;color:var(--mute)}
+.comm table{width:100%;border-collapse:collapse;font-size:15px}
+.comm th{font-weight:500;font-size:13px;color:var(--mute);text-align:right;padding:6px 0;border-bottom:1px solid #d6cbb6}
+.comm th:first-child,.comm td:first-child{text-align:left}
+.comm td{padding:8px 0;text-align:right;border-bottom:1px solid #eee6d6;font-variant-numeric:tabular-nums;white-space:nowrap}
+.comm td.k{font-weight:600}
+.promise{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.promise div{padding:24px 24px 0 0}
+.promise div+div{padding-left:24px;border-left:1px solid #d6cbb6}
+.promise p.q{font:italic 500 clamp(22px,2.2vw,28px)/1.2 "Bodoni Moda",Georgia,serif;color:var(--ink)}
+.promise p.s{margin-top:10px;color:var(--mute);font-size:15px}
+/* customer */
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--line)}
+.cg div{padding:24px 22px 8px 0}
+.cg div+div{padding-left:22px;border-left:1px solid var(--line)}
+.cg h3{font-size:26px;margin-bottom:10px}
+.cg p{color:var(--soft);font-size:16px}
+.cg .hk{display:block;margin-top:12px;font:italic 500 18px/1.3 "Bodoni Moda",Georgia,serif;color:var(--rose)}
+.next{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding:22px 26px;border:1px solid var(--line)}
+.next svg{width:86px;height:100px}
+.next b{display:block;font-weight:600;font-size:18px}
+.next p{color:var(--soft)}
+/* company */
+.cog{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #d6cbb6}
+.facts span{color:var(--mute);font-size:15px}
+.facts b{font-weight:600}
+.quote{margin-top:28px;font:italic 500 clamp(26px,2.8vw,36px)/1.15 "Bodoni Moda",Georgia,serif}
+/* contact */
+.contact{background:var(--crim);color:#fff}
+.ctg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.contact .lede{color:#ffdfe3;margin-top:16px}
+.cl{list-style:none;margin:0;padding:0;border-top:1px solid #ef9aa6}
+.cl li{padding:18px 0;border-bottom:1px solid #ef9aa6;display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:baseline}
+.cl span{font-size:14px;color:#ffdfe3}
+.cl a{font:500 clamp(24px,2.4vw,32px)/1.15 "Bodoni Moda",Georgia,serif;text-decoration:none;overflow-wrap:anywhere}
+.cl a:hover{text-decoration:underline}
+.copy{font:500 13px "Hanken Grotesk",sans-serif;background:none;border:1px solid #ef9aa6;color:#fff;min-height:32px;padding:4px 10px;margin-left:10px;cursor:pointer;vertical-align:middle}
+form{display:flex;margin-top:26px;border-bottom:1px solid #fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+input{flex:1;min-width:0;background:transparent;border:0;color:#fff;font:18px "Hanken Grotesk",sans-serif;padding:12px 0;min-height:50px}
+input::placeholder{color:#ffc3cb}
+.sub{background:none;border:0;color:#fff;font:700 16px "Hanken Grotesk",sans-serif;cursor:pointer;padding:12px 0 12px 16px;min-height:50px;white-space:nowrap}
+.sub:hover{text-decoration:underline}
+#msg{min-height:1.6em;margin-top:10px;font-size:14px;color:#fff}
+.contact :focus-visible{outline-color:#fff}
+footer{background:var(--deep);padding-top:56px;padding-bottom:40px;font-size:15px;color:var(--soft)}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:28px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.fh{font:600 14px "Hanken Grotesk",sans-serif;color:#8fa79c;margin:0 0 10px;letter-spacing:0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer ul a{text-decoration:none;color:var(--linen);display:inline-block;padding:4px 0}
+footer ul a:hover{text-decoration:underline}
+footer .mark{color:var(--linen);display:inline-block;margin-bottom:12px}
+.fine{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:18px;font-size:13px;color:#8fa79c}
+@media(max-width:960px){
+.hp{min-height:0;aspect-ratio:4/3}
+.hg,.sg,.pg,.cog,.ctg,.twist,.miss{grid-template-columns:minmax(0,1fr)}
+.clock{position:static;display:none}
+.beat{min-height:0;opacity:1}
+.beat .bt{display:block}
+.fg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.fg>div:first-child{grid-column:1/-1}
+}
+@media(max-width:680px){
+.top nav a:not(.btn){display:none}
+.brow{grid-template-columns:repeat(3,max-content);gap:1.1em;font-size:clamp(9px,calc((100vw - 116px)/27),15px)}
+.brow.hd span:nth-child(1){width:calc(3*1.12em + 4px)}.brow.hd span:nth-child(2){width:calc(7*1.12em + 12px)}.brow.hd span:nth-child(4){width:calc(12*1.12em + 22px)}
+.board{padding:14px 12px}
+.brow>:nth-child(3){display:none}
+.hooks ul{grid-template-columns:minmax(0,1fr);gap:14px}
+.promise{grid-template-columns:minmax(0,1fr)}
+.promise div+div{padding-left:0;border-left:0;border-top:1px solid #d6cbb6;margin-top:20px}
+.cg{grid-template-columns:minmax(0,1fr)}
+.cg div,.cg div+div{padding-left:0;border-left:0}
+.cg div+div{border-top:1px solid var(--line)}
+.facts li,.cl li{grid-template-columns:minmax(0,1fr);gap:2px}
+.grid{grid-template-columns:28px repeat(12,minmax(0,1fr));gap:2px;font-size:10.5px}
+.grid .hr:nth-child(even){visibility:hidden}
+.next{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:370px){.brow>:first-child{display:none}.brow{font-size:clamp(9px,calc((100vw - 80px)/21),14px)}}
+@media(min-width:601px) and (max-width:960px){.hp{aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.beat{opacity:1}.pair s{background-size:100% 1.5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="in top">
+<a class="mark" href="#top" aria-label="Wusaa, back to top" translate="no">wusaa<span>.</span></a>
+<nav aria-label="Main">
+<a href="#story">The story</a>
+<a href="#partners">For barbershops</a>
+<a href="#customers">For customers</a>
+<a href="#company">Company</a>
+<a class="btn red" href="#contact">Partner with us</a>
+</nav>
+</header>
+
+<main id="main">
+<section class="in hero" id="top">
+<div class="hg">
+<div class="ht">
+<h1>The chair is ready. The books are done.</h1>
+<p class="lede">Wusaa is the app barbershops and their customers share. Customers join the queue or book a slot from anywhere and keep their style in a Hair Vault. Shops run billing, commissions, offers and the queue from Wusaa Partner.</p>
+<div class="ctas">
+<a class="btn red" href="#partners">I run a barbershop</a>
+<a class="btn line" href="#customers">I get my hair cut</a>
+</div>
+<p class="soonline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .7.7 1.1 1.3.8L21 13a1.2 1.2 0 0 0 0-2L6.3 2.4C5.7 2 5 2.5 5 3.2z" fill="currentColor"/></svg>Both apps are coming soon on Google Play.</p>
+</div>
+<figure class="hp"><img src="img/cut2.jpg" width="800" height="1200" alt="A barber shaping a customer's fade with clippers and a comb" fetchpriority="high"></figure>
+</div>
+
+<div class="board" role="region" aria-label="Example live queue board for a barbershop">
+<div class="bh"><b>Sharp Edge, Salt Lake</b><span class="live"><i></i>Live queue</span><span>3 barbers on shift, 6:24 pm</span></div>
+<div class="bscroll">
+<div class="brow hd" aria-hidden="true"><span><small>Token</small></span><span><small>Name</small></span><span><small>Service</small></span><span><small>Status</small></span></div>
+<div id="rows"></div>
+</div>
+<p class="bnote">Example shop. Customers see their place from home and arrive when it's their turn.</p>
+</div>
+</section>
+
+<div class="hooks">
+<div class="in"><ul>
+<li>“Wait at home, not at the shop.”<small>Join the queue from anywhere</small></li>
+<li>“Your style, in your pocket.”<small>Every cut saved in your Hair Vault</small></li>
+<li>“Dukaan ka poora hisaab, sab Wusaa.”<small>The shop's whole account, sorted</small></li>
+</ul></div>
+</div>
+
+<section class="paper sec story" id="story">
+<div class="in">
+<div class="head">
+<h2>The customer you never saw walk past.</h2>
+<p class="lede" style="margin-top:20px">Every evening, office-goers near your shop decide where to get their hair cut. They decide from their desks, and they only pick a shop that can tell them it has a free chair.</p>
+</div>
+<div class="sg">
+<div class="clock" aria-hidden="true">
+<div class="t" id="clk">6:15<sup id="ampm">pm</sup></div>
+<p class="day" id="day">Wednesday, at his desk</p>
+<div class="track"><i id="trk"></i></div>
+</div>
+<ol class="beats">
+<li class="beat on" data-t="6:15" data-a="pm" data-d="Wednesday, at his desk">
+<p class="bt">6:15 pm</p>
+<h3>Arjun's hair is two weeks overdue.</h3>
+<p>He works in Sector V and lives in Salt Lake. Sunday is the only day he gets with his family, and he isn't spending it on a salon bench for two hours.</p>
+<p>A weekday evening would suit him perfectly. But from his desk he can't tell whether any shop near home will have a free chair when he gets there. So, like most weeks, he doesn't risk it.</p>
+<figure class="shot"><img src="img/desk1.jpg" width="1400" height="934" loading="lazy" alt="An office-goer at his desk, working on a laptop"></figure>
+</li>
+<li class="beat" data-t="6:17" data-a="pm" data-d="Wednesday, packing up">
+<p class="bt">6:17 pm</p>
+<h3>This week, he opens Wusaa.</h3>
+<p>The shop near his house has a 7:30 slot free with Koushik, the barber who did his last cut. He books it before he shuts his laptop.</p>
+<div class="scr" aria-label="Example booking screen">
+<div class="sh">Sharp Edge, Salt Lake<span>Today</span></div>
+<div class="slots"><span>6:30</span><span>6:45</span><span class="ok">7:00</span><span>7:15</span><span class="pick">7:30</span><span class="ok">7:45</span><span>8:00</span><span class="ok">8:15</span></div>
+<div class="cta">Book 7:30 with Koushik</div>
+</div>
+</li>
+<li class="beat" data-t="7:30" data-a="pm" data-d="Wednesday, in the chair">
+<p class="bt">7:30 pm</p>
+<h3>He walks straight into the chair.</h3>
+<p>No bench, no waiting. Koushik opens Arjun's Hair Vault and sees the last cut: low taper fade, #1 into #2, two inches on top. Nothing to explain.</p>
+<div class="scr" aria-label="Example Hair Vault entry">
+<div class="sh">Arjun's Hair Vault<span>Last visit 42 days ago</span></div>
+<div class="vault"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="22" fill="#ece3d2"/><path d="M12 22c0-8 5-13 11-13s11 5 11 12c-3-3-7-4-11-4s-8 1-11 5z" fill="#0d2a20"/><ellipse cx="23" cy="26" rx="10" ry="12" fill="none" stroke="#0d2a20" stroke-width="1.6"/></svg><span><b>Low taper fade</b><br>#1 into #2, 2 in on top, beard 3 mm</span></div>
+</div>
+</li>
+<li class="beat" data-t="7:55" data-a="pm" data-d="Wednesday, on his way home">
+<p class="bt">7:55 pm</p>
+<h3>The bill arrives on WhatsApp.</h3>
+<p>The shop's name and price are now in his phone, and today's look is saved for next time. In about six weeks, he'll get a reminder to book his usual slot.</p>
+<div class="scr" aria-label="Example WhatsApp bill">
+<div class="wa"><b>Thank you, Arjun!</b>Today's bill is attached. Your look is saved in your Hair Vault. Sharp Edge via Wusaa</div>
+</div>
+</li>
+<li class="beat" data-t="10:00" data-a="am" data-d="Sunday, at home">
+<p class="bt">Sunday, 10:00 am</p>
+<h3>His Sunday is still his.</h3>
+<p>He got a better haircut, faster, on a day that suited him. Sharp Edge got a new regular, on a weekday evening, in an hour that would otherwise have been quiet.</p>
+</li>
+</ol>
+</div>
+
+<div class="twist">
+<div>
+<h3>Meanwhile, two streets away.</h3>
+<p style="margin-top:16px">At 6:15 the shop on Arjun's way home had two empty chairs. It has better prices and a barber with twenty years in the trade. Arjun never knew. He didn't choose another shop over it. It simply never showed up on his phone.</p>
+</div>
+<div>
+<p class="big">If your shop isn't on Wusaa, you're not on the list your customers are choosing from.</p>
+<p>Wusaa puts your shop, your free slots and your wait time in front of the people who live and work around you. We bring the customer to your door. Your service keeps him.</p>
+<p style="margin-top:22px"><a class="btn red" href="#contact">Get your shop on Wusaa</a></p>
+</div>
+</div>
+<p style="margin-top:14px;font-size:13px;color:var(--mute)">Arjun and the shops are illustrative.</p>
+</div>
+</section>
+
+<section class="in sec" id="missing">
+<h2 style="max-width:16em">What both sides are missing today.</h2>
+<p class="lede" style="margin-top:20px">Barbershops and their customers have been making do with notebooks, benches and memory. Here is what changes.</p>
+<div class="miss">
+<div>
+<h3>For barbershops<small>Wusaa Partner</small></h3>
+<ul class="pair" id="pairA">
+<li><s>An hour or three on the 30th working out each barber's commission.</s><b>Every barber's earnings, slabs and settlement in one tap. Your barbers see it too.</b></li>
+<li><s>No idea how many customers came back last month.</s><b>See who returned, who's overdue, and remind them on WhatsApp.</b></li>
+<li><s>Tuesday afternoon, empty chairs, same rent.</s><b>See your empty hours and fill them with an offer, sent in one tap.</b></li>
+<li><s>A crowded bench on Sunday and customers who walk out.</s><b>A queue customers can join from home and leave without losing their place.</b></li>
+<li><s>No way to reach the office-goers in your area.</s><b>Wusaa runs local ads that put your shop in front of them.</b></li>
+</ul>
+</div>
+<div>
+<h3>For customers<small>Wusaa</small></h3>
+<ul class="pair" id="pairB">
+<li><s>Two hours on a bench, every Sunday.</s><b>Join the queue from home and walk in when it's your turn.</b></li>
+<li><s>Explaining your haircut from scratch, every time.</s><b>Your Hair Vault keeps every cut, so any barber gets it right.</b></li>
+<li><s>Not knowing if a shop has a free chair after office.</s><b>See free slots near you and book before you leave work.</b></li>
+<li><s>Forgetting it's been two months.</s><b>A reminder when your usual trim is due.</b></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="paper sec" id="partners">
+<div class="in">
+<figure class="shot wide" style="margin-bottom:clamp(40px,6vw,72px)"><img src="img/interior.jpg" width="933" height="1400" loading="lazy" alt="An empty barber chair in a quiet shop" style="aspect-ratio:21/8;object-position:50% 62%"></figure>
+<div class="pg">
+<div>
+<h2>Your empty chair costs the same as a full one.</h2>
+<p class="lede" style="margin-top:20px">Rent, light and salaries run whether someone is in the chair or not. Wusaa Partner shows you exactly which hours are empty, and gives you a way to fill them without touching your regular prices.</p>
+<ul class="pts">
+<li><b>Billing on WhatsApp</b><span>Ring up a cut and the bill reaches the customer's phone with your shop's name on it.</span></li>
+<li><b>Commission, worked out</b><span>Slabs, take-home and the settlement khata for every barber, ready on the 30th.</span></li>
+<li><b>Offers that open and close</b><span>Pick the hours and the discount, send it to everyone who's been in. It expires by itself.</span></li>
+<li><b>Queue and bookings</b><span>Walk-ins, bookings and the live queue on one screen, for every barber.</span></li>
+<li><b>Your customer list</b><span>Every customer who installs Wusaa is one you can reach for free. The list is yours.</span></li>
+</ul>
+</div>
+<div>
+<div class="heat">
+<div class="hh"><b>This week's chairs</b><span>How full each hour was, Monday to Sunday</span></div>
+<div class="grid" id="grid" role="img" aria-label="Heatmap of chair occupancy by day and hour. Weekends are full; Tuesday and Wednesday afternoons are nearly empty."></div>
+<div class="leg"><p>Tuesday and Wednesday, 2 to 4 pm, are nearly empty.</p><button type="button" id="fillbtn">Send a midweek offer</button></div>
+<p id="hmsg" role="status" aria-live="polite"></p>
+</div>
+<div class="comm">
+<div class="hh"><b>Commission, 30 November</b><span>Ready in one tap</span></div>
+<table>
+<thead><tr><th scope="col">Barber</th><th scope="col">Sales</th><th scope="col">Share</th><th scope="col">Take-home</th></tr></thead>
+<tbody id="cm"></tbody>
+</table>
+</div>
+<p style="margin-top:12px;font-size:13px;color:var(--mute)">Example data. Commission rates are set by each shop.</p>
+</div>
+</div>
+<div class="promise">
+<div><p class="q">“Your munshi, in your pocket.”</p><p class="s">The shop's whole account, from the ₹100 cutting to the ₹2,500 treatment, kept the same way.</p></div>
+<div><p class="q">“We track the money. We never touch it.”</p><p class="s">Payments go to you as they always have. Wusaa keeps the record.</p></div>
+<div><p class="q">“Day one, not the last version.”</p><p class="s">Every update makes your shop smarter, on the same plan.</p></div>
+</div>
+</div>
+</section>
+
+<section class="in sec" id="customers">
+<h2 style="max-width:14em">Never explain your haircut again.</h2>
+<p class="lede" style="margin-top:20px">Wusaa is for the person in the chair. Your time, your barber, your look, kept in one app.</p>
+<figure class="shot wide" style="margin-top:clamp(32px,4vw,48px)"><img src="img/cut1.jpg" width="1600" height="1067" loading="lazy" alt="A barber trimming a customer's hair with clippers" style="object-position:50% 35%"></figure>
+<div class="cg">
+<div><h3>The queue you can leave</h3><p>Join your shop's queue from home or scan the code on the bench, then go about your day. You'll get a message about 15 minutes before your turn.</p><span class="hk">“Wait at home, not at the shop.”</span></div>
+<div><h3>Book before you leave office</h3><p>See which shops near you have a free slot tonight and book it from your desk.</p><span class="hk">“Book at 6. In the chair by 7:30.”</span></div>
+<div><h3>Hair Vault</h3><p>Every cut, with the barber, the details and photos, saved for the next time and the next barber.</p><span class="hk">“Your style, in your pocket.”</span></div>
+</div>
+<div class="next">
+<svg viewBox="0 0 86 100" aria-hidden="true"><path d="M43 8c20 0 32 15 32 36 0 26-14 48-32 48S11 70 11 44C11 23 23 8 43 8z" fill="none" stroke="#ece3d2" stroke-width="2"/><path d="M14 30h58M11 50h64M20 72h46" stroke="#ff8a9a" stroke-width="1.4" stroke-dasharray="3 4"/><circle cx="14" cy="30" r="2.5" fill="#ff8a9a"/><circle cx="72" cy="30" r="2.5" fill="#ff8a9a"/><circle cx="11" cy="50" r="2.5" fill="#ff8a9a"/><circle cx="75" cy="50" r="2.5" fill="#ff8a9a"/><circle cx="20" cy="72" r="2.5" fill="#ff8a9a"/><circle cx="66" cy="72" r="2.5" fill="#ff8a9a"/></svg>
+<div><b>Coming next: Face Shape Analyzer</b><p>Take a selfie and Wusaa works out your face shape, then suggests the cuts that suit it. You arrive knowing what you want, and your barber just cuts.</p></div>
+</div>
+</section>
+
+<section class="paper sec" id="company">
+<div class="in cog">
+<div>
+<h2>One app for every barbershop in India.</h2>
+<p class="lede" style="margin-top:20px">From the ₹100 para saloon to the ₹2,500 studio, barbershops run on regulars and on cash kept in a notebook. Wusaa gives them the system that bigger businesses take for granted, and connects them with the customers around them.</p>
+<p class="quote">“We bring the customer to the door. The shop's service keeps him.”</p>
+</div>
+<div>
+<figure class="shot" style="margin-bottom:28px"><img src="img/beard.jpg" width="1400" height="928" loading="lazy" alt="A street barber in India shaving a customer, black and white" style="aspect-ratio:3/2"></figure>
+<ul class="facts" aria-label="Company facts">
+<li><span>Products</span><b>Wusaa Partner for barbershops, and Wusaa for their customers</b></li>
+<li><span>Stage</span><b>In development, launching on Google Play first</b></li>
+<li><span>Starting in</span><b>Kolkata and West Bengal, in Bengali, Hindi and English</b></li>
+<li><span>Principle</span><b>Wusaa is software. We don't cut hair; we help the people who do.</b></li>
+<li><span>Talk to us</span><b><a href="mailto:admin@wusaa.in">admin@wusaa.in</a> for investors, grant bodies and press</b></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="contact sec" id="contact">
+<div class="in ctg">
+<div>
+<h2>Get your shop on Wusaa.</h2>
+<p class="lede">Call or write and we'll come to your shop, set it up with you and train your barbers. Customers can leave an email to hear the day the app goes live.</p>
+<form id="f" novalidate>
+<label class="vh" for="email">Email address</label>
+<input id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="name@example.com">
+<button class="sub" type="submit">Tell me at launch</button>
+</form>
+<p id="msg" role="status" aria-live="polite"></p>
+</div>
+<ul class="cl">
+<li><span>Phone</span><div><a href="tel:+919477642624">+91 94776 42624</a><button class="copy" type="button" data-copy="+91 94776 42624">Copy</button></div></li>
+<li><span>Email</span><div><a href="mailto:admin@wusaa.in">admin@wusaa.in</a><button class="copy" type="button" data-copy="admin@wusaa.in">Copy</button></div></li>
+<li><span>Web</span><div><a href="https://wusaa.in">wusaa.in</a></div></li>
+</ul>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="in">
+<div class="fg">
+<div><a class="mark" href="#top" translate="no">wusaa<span>.</span></a><p style="max-width:28em">The app barbershops and their customers share. Wusaa Partner and Wusaa are coming soon on Google Play.</p><p style="margin-top:10px;font:italic 500 20px 'Bodoni Moda',Georgia,serif;color:var(--linen)">Sab Wusaa.</p></div>
+<div><h2 class="fh">Contact</h2><ul><li><a href="mailto:admin@wusaa.in">admin@wusaa.in</a></li><li><a href="tel:+919477642624">+91 94776 42624</a></li></ul></div>
+<div><h2 class="fh">Legal</h2><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+</div>
+<div class="fine"><span>© <span id="yr">2026</span> Wusaa. All rights reserved.</span><span>Photos from Unsplash by Redd Francisco, Proxyclick, František Čaník, Hair Spies and Adam Sherez. Google Play is a trademark of Google LLC.</span></div>
+</div>
+</footer>
+
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* split-flap board */
+const W=innerWidth<=680?[3,7,0,12]:[4,10,15,13];
+const Q=[["A11","Rohan","Beard trim","In chair"],["A12","Walk-in","Haircut","Next"],["A13","Kabir","Kids cut","About 15 min"],["A14","Aarav","Saved style","At home"],["B07","Arjun","Usual cut","Booked 7:30"]];
+const U=[[0,"Bill sent"],[1,"In chair"],[2,"Next"],[3,"About 15 min"],[4,"On his way"]];
+const rows=document.getElementById('rows');
+const pad=(s,n)=>(s.toUpperCase()+' '.repeat(n)).slice(0,n);
+const cell=c=>`<i>${c===' '?'&nbsp;':c}</i>`;
+rows.innerHTML=Q.map((r,i)=>`<div class="brow${i===4?' you':''}" role="row" aria-label="${r.join(', ')}">${r.map((v,j)=>`<span class="flap${j===3?' st':''}" aria-hidden="true">${[...pad(v,W[j])].map(cell).join('')}</span>`).join('')}</div>`).join('');
+const AZ='ABCDEFGHIJKLMNOPRSTUVWXYZ0123456789';
+const set=(flap,text,n)=>{const cs=flap.querySelectorAll('i'),tx=[...pad(text,n)];
+cs.forEach((c,k)=>{const want=tx[k];let steps=still?0:3+Math.floor(Math.random()*5);
+const tick=()=>{if(steps-->0){c.textContent=AZ[Math.floor(Math.random()*AZ.length)];c.classList.remove('f');void c.offsetWidth;c.classList.add('f');setTimeout(tick,70)}else{c.innerHTML=want===' '?'&nbsp;':want}};setTimeout(tick,k*35)})};
+const brs=[...rows.children];
+if(!still){brs.forEach(br=>br.querySelectorAll('.flap').forEach((f,j)=>set(f,f.textContent.replace(/ /g,' ').trim(),W[j])))}
+let u=0;const upd=setInterval(()=>{if(u>=U.length||still){clearInterval(upd);return}const [ri,txt]=U[u++];const fl=brs[ri].querySelectorAll('.flap')[3];set(fl,txt,W[3]);const r=Q[ri];r[3]=txt;brs[ri].setAttribute('aria-label',r.join(', '))},3200);
+
+/* story clock */
+const beats=[...document.querySelectorAll('.beat')],clk=document.getElementById('clk'),day=document.getElementById('day'),trk=document.getElementById('trk');
+const show=b=>{beats.forEach(x=>x.classList.toggle('on',x===b));clk.firstChild.textContent=b.dataset.t;document.getElementById('ampm').textContent=b.dataset.a;day.textContent=b.dataset.d;trk.style.width=((beats.indexOf(b)+1)/beats.length*100)+'%'};
+if('IntersectionObserver' in window){const sio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)show(e.target)})},{rootMargin:'-45% 0px -45% 0px'});beats.forEach(b=>sio.observe(b))}
+show(beats[0]);
+
+/* strike-through on view */
+const pairs=document.querySelectorAll('.pair');
+if('IntersectionObserver' in window&&!still){const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');pio.unobserve(e.target)}}),{threshold:.35});pairs.forEach(p=>pio.observe(p))}else pairs.forEach(p=>p.classList.add('go'));
+
+/* heatmap */
+const D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],H=[10,11,12,13,14,15,16,17,18,19,20,21];
+let s=11;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const val=(d,h)=>{let v=d>=5?.82:.42;if(h>=18&&h<=20)v+=d>=5?.1:.28;if(h>=13&&h<=16&&d<5)v-=.2;if((d===1||d===2)&&(h===14||h===15))v=.06;return Math.max(.04,Math.min(.97,v+(rnd()-.5)*.14))};
+const g=document.getElementById('grid');
+let html='<span></span>'+H.map(h=>`<span class="hr">${h>12?h-12:h}</span>`).join('');
+D.forEach((d,di)=>{html+=`<span class="r">${d}</span>`+H.map(h=>{const v=val(di,h),e=(di===1||di===2)&&(h===14||h===15);return `<span class="c${e?' e':''}" style="--v:${v.toFixed(2)}"></span>`}).join('')});
+g.innerHTML=html;
+const fb=document.getElementById('fillbtn'),hm=document.getElementById('hmsg');
+fb.addEventListener('click',()=>{const es=[...g.querySelectorAll('.c.e')];es.forEach((c,i)=>setTimeout(()=>c.classList.add('fill'),still?0:i*160));fb.disabled=true;fb.textContent='Offer sent';hm.textContent='Offer sent to everyone who visited in the last two months. It closes by itself on Thursday.'});
+
+/* commission */
+const NF=new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0});
+const C=[["Koushik",38400,.4],["Santosh",29750,.35],["Rahul",21200,.35]];
+document.getElementById('cm').innerHTML=C.map(c=>`<tr><td class="k">${c[0]}</td><td>${NF.format(c[1])}</td><td>${Math.round(c[2]*100)}%</td><td class="k">${NF.format(c[1]*c[2])}</td></tr>`).join('');
+
+/* form + copy */
+const f=document.getElementById('f'),em=document.getElementById('email'),m=document.getElementById('msg');
+f.addEventListener('submit',ev=>{ev.preventDefault();const v=em.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent='Enter an email address like name@example.com.';em.focus();return}
+m.textContent='Thank you. We will write to you on launch day.';f.reset()});
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy',1800)}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
