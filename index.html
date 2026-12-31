@@ -48,7 +48,7 @@ h1{font-size:clamp(46px,6.4vw,92px);font-weight:500}
 h2{font-size:clamp(38px,5.2vw,72px)}
 h3{font-size:clamp(24px,2.2vw,30px);line-height:1.12}
 p{margin:0;text-wrap:pretty}
-.in{max-width:1200px;margin:0 auto;padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
+.in{--side:max(5vw,18px);max-width:calc(1200px + 2*var(--side));margin:0 auto;padding-left:var(--side);padding-right:var(--side)}
 .sec{padding-top:clamp(80px,11vw,150px);padding-bottom:clamp(80px,11vw,150px)}
 .lede{font-size:19px;color:var(--soft);max-width:34em}
 .paper{background:var(--paper);color:var(--ink)}
@@ -101,7 +101,7 @@ p{margin:0;text-wrap:pretty}
 .bh .live i{width:8px;height:8px;border-radius:50%;background:var(--rose);animation:blink 1.6s ease-in-out 6}
 @keyframes blink{50%{opacity:.2}}
 .bscroll{overflow-x:auto}
-.brow{display:grid;grid-template-columns:repeat(4,max-content);gap:1.1em;align-items:center;padding:.4em 0;border-top:1px solid #163a2d;font-size:clamp(10px,1.4vw,17px)}
+.brow{display:grid;grid-template-columns:repeat(4,max-content);gap:1.1em;align-items:center;padding:.4em 0;border-top:1px solid #163a2d;font-size:clamp(9.5px,1.38vw,17px)}
 .brow.hd{border-top:0;color:#8fa79c;padding-bottom:8px}
 .brow.hd small{font-size:13px}
 .brow.hd span:nth-child(1){width:calc(4*1.12em + 6px)}.brow.hd span:nth-child(2){width:calc(10*1.12em + 18px)}.brow.hd span:nth-child(3){width:calc(15*1.12em + 28px)}.brow.hd span:nth-child(4){width:calc(13*1.12em + 24px)}
@@ -155,11 +155,11 @@ p{margin:0;text-wrap:pretty}
 .miss h3{padding-bottom:14px;border-bottom:2px solid var(--linen);margin-bottom:6px}
 .miss h3 small{display:block;font:500 15px "Hanken Grotesk",sans-serif;color:var(--soft);margin-top:6px;letter-spacing:0}
 .pair{list-style:none;margin:0;padding:0}
-.pair li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}
-.pair s{color:#8fa79c;text-decoration:none;justify-self:start;background:linear-gradient(var(--rose),var(--rose)) 0 58%/0% 1.5px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .8s cubic-bezier(.6,0,.2,1)}
+.pair li{padding:18px 0;border-bottom:1px solid var(--line)}
+.pair s{color:#8fa79c;text-decoration:none;background:linear-gradient(var(--rose),var(--rose)) 0 58%/0% 1.5px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .8s cubic-bezier(.6,0,.2,1)}
 .pair.go s{background-size:100% 1.5px}
 .pair li:nth-child(2) s{transition-delay:.15s}.pair li:nth-child(3) s{transition-delay:.3s}.pair li:nth-child(4) s{transition-delay:.45s}.pair li:nth-child(5) s{transition-delay:.6s}
-.pair b{font-weight:600;font-size:18px}
+.pair b{display:block;margin-top:6px;font-weight:600;font-size:18px}
 /* partner */
 .pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:start}
 .pts{list-style:none;margin:28px 0 0;padding:0}
@@ -235,7 +235,7 @@ p{margin:0;text-wrap:pretty}
 .cl{list-style:none;margin:0;padding:0;border-top:1px solid #ef9aa6}
 .cl li{padding:18px 0;border-bottom:1px solid #ef9aa6;display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:baseline}
 .cl span{font-size:14px;color:#ffdfe3}
-.cl a{font:500 clamp(24px,2.4vw,32px)/1.15 "Bodoni Moda",Georgia,serif;text-decoration:none;overflow-wrap:anywhere}
+.cl a{font:500 clamp(24px,2.4vw,32px)/1.15 "Bodoni Moda",Georgia,serif;font-variation-settings:"opsz" 11;text-decoration:none;overflow-wrap:anywhere}
 .cl a:hover{text-decoration:underline}
 .copy{font:500 13px "Hanken Grotesk",sans-serif;background:none;border:1px solid #ef9aa6;color:#fff;min-height:32px;padding:4px 10px;margin-left:10px;cursor:pointer;vertical-align:middle}
 form{display:flex;margin-top:26px;border-bottom:1px solid #fff}
@@ -289,8 +289,13 @@ footer .mark{color:var(--linen);display:inline-block;margin-bottom:12px}
 .grid .hr:nth-child(even){visibility:hidden}
 .next{grid-template-columns:minmax(0,1fr)}
 }
-@media(max-width:370px){.brow>:first-child{display:none}.brow{font-size:clamp(9px,calc((100vw - 80px)/21),14px)}}
+@media(max-width:370px){.brow>:first-child{display:none}.brow{font-size:clamp(8px,calc((100vw - 80px)/25),14px)}}
 @media(min-width:601px) and (max-width:960px){.hp{aspect-ratio:16/9}}
+/* large monitors and zoomed-out windows: scale the whole page so it keeps filling the screen */
+@media(min-width:1800px){body{zoom:1.1}}
+@media(min-width:2200px){body{zoom:1.25}}
+@media(min-width:2700px){body{zoom:1.45}}
+@media(min-width:3400px){body{zoom:1.8}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.beat{opacity:1}.pair s{background-size:100% 1.5px}}
 </style>
 </head>
